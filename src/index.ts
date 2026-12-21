@@ -64,7 +64,7 @@ export {
   type Applies,
 } from "./core/verifier.js";
 export { inspectMedia, kindOfMime, wavDuration, mp4Duration, pngDimensions, jpegDimensions, type MediaInfo } from "./core/media.js";
-export { builtInVerifiers, requirements, media, duplicates, text } from "./verifiers/index.js";
+export { builtInVerifiers, requirements, media, duplicates, text, geodeliver } from "./verifiers/index.js";
 export { credentialsFor, isConfigured, canUse, type CredentialOverrides } from "./core/credentials.js";
 export { JobCache, defaultCacheFile, type JobCacheOptions } from "./core/jobCache.js";
 export {
