@@ -1,0 +1,30 @@
+{
+  "job": {
+    "title": "Offensive Security Consultant",
+    "excerpt": "SpecterOps is looking for an Offensive Security Consultant to work on the Consulting Services team as operators, trainers, and program developers.",
+    "companyName": "SpecterOps",
+    "companySlug": "specterops",
+    "companyLogo": "https://cdn-images.himalayas.app/1dcs9qsuiha5qd1j90e4d4bkcff4",
+    "employmentType": "Full Time",
+    "minSalary": 120000,
+    "maxSalary": 150000,
+    "salaryPeriod": "annual",
+    "seniority": ["Senior"],
+    "currency": "USD",
+    "locationRestrictions": ["United States"],
+    "timezoneRestrictions": [-10, -9, -8, -7, -6, -5, 14],
+    "categories": [
+      "Offensive-Security-Consulting",
+      "Penetration-Tester",
+      "Red-Team-Consultant",
+      "Security-Consultant",
+      "Application-Security-Consultant"
+    ],
+    "parentCategories": ["Developer"],
+    "description": "<p><a href=\"https://himalayas.app/companies/specterops\">SpecterOps</a> is looking for an <strong>Offensive Security Consultant </strong>to work on the Consulting Services team as operators, trainers, and program developers. The Adversary Simulation service line primarily works in large commercial enterprises conducting offensive security assessment services (red team assessments, penetration tests, offensive maturity assessments, web application tests, and specialty security assessments), supporting internal offensive programs, delivering training courses, and supporting research and development efforts. Our consultants work both onsite and offsite in diverse environments supporting our customers, anywhere from developing toolsets in support of operations to briefing executives.</p><p>A successful candidate will have excellent technical skills, impeccable soft skills, and be a well-organized, self-directed individual.</p><p><strong>Salary Range</strong>: Base salary annually, commensurate with experience.</p><ul> <li>Consultant - $120,000 - $150,000</li> </ul><p><strong>Location</strong>: This position is remote, based in the U.S. with travel quarterly for in person company events </p>",
+    "pubDate": 1797951594,
+    "expiryDate": 1803135593,
+    "applicationLink": "https://himalayas.app/companies/specterops/jobs/offensive-security-consultant?utm_source=api",
+    "guid": "https://himalayas.app/companies/specterops/jobs/offensive-security-consultant"
+  }
+}

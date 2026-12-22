@@ -1,6 +1,7 @@
 import type { Connector } from "../core/connector.js";
 import { algora, createAlgora } from "./algora/index.js";
 import { dice } from "./dice/index.js";
+import { himalayas } from "./himalayas/index.js";
 import { kaggle } from "./kaggle/index.js";
 import { kariaa, kariaaJobs } from "./kariaa/index.js";
 import { nearAgentMarket } from "./near-agent-market/index.js";
@@ -28,6 +29,7 @@ export const builtInConnectors: Connector[] = [
   yeswehack,
   printify,
   remotive,
+  himalayas,
   dice,
 ];
 
@@ -44,5 +46,6 @@ export {
   yeswehack,
   printify,
   remotive,
+  himalayas,
   dice,
 };
