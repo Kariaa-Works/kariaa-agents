@@ -22,14 +22,39 @@ Three people use the same verdict:
 
 All deterministic, no network, no models.
 
-| id             | checks                                                                                                                                                                                                                         | answers uncertain when                                                                                              |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| `requirements` | enough pieces; each file is one of the task's kinds and within `max_bytes`; written answers within `min_chars` / `max_chars`; required questions answered; choice answers are valid options (text, number, or a unique prefix) | never                                                                                                               |
-| `media`        | each file's bytes match its declared type; it is big enough to be a real recording or photo; clips are at least a second and within `max_seconds` (plus one second of tolerance); images are at least 320 px on a side         | the format's duration or size is not readable (MP3, OGG, WebM, WebP, HEIC); readable: WAV, MP4, MOV, M4A, PNG, JPEG |
-| `duplicates`   | no two pieces share the same bytes (or the same normalized text); none is in the platform's `known_fingerprints`                                                                                                               | never                                                                                                               |
-| `text`         | a written answer has at least three words, is not a repeated character or keyboard mashing, and is not the task's own material pasted back                                                                                     | never                                                                                                               |
+| id              | checks                                                                                                                                                                                                                         | answers uncertain when                                                                                              |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- |
+| `requirements`  | enough pieces; each file is one of the task's kinds and within `max_bytes`; written answers within `min_chars` / `max_chars`; required questions answered; choice answers are valid options (text, number, or a unique prefix) | never                                                                                                               |
+| `media`         | each file's bytes match its declared type; it is big enough to be a real recording or photo; clips are at least a second and within `max_seconds` (plus one second of tolerance); images are at least 320 px on a side         | the format's duration or size is not readable (MP3, OGG, WebM, WebP, HEIC); readable: WAV, MP4, MOV, M4A, PNG, JPEG |
+| `duplicates`    | no two pieces share the same bytes (or the same normalized text); none is in the platform's `known_fingerprints`                                                                                                               | never                                                                                                               |
+| `text`          | a written answer has at least three words, is not a repeated character or keyboard mashing, and is not the task's own material pasted back                                                                                     | never                                                                                                               |
+| `worksheet-key` | first recorded threshold and all tied series in a tagged text worksheet                                                                                                                                                        | grid, question or answer cannot be read in the format below                                                         |
 
 Each applies only to the media it understands; `requirements` and `duplicates` apply to every task.
+
+### Worksheet answer keys
+
+A curriculum writer updates a chart but leaves the old answer on the teacher's sheet. To check the two together, set the job tag `worksheet-key` and declare text in `requirements.files.kinds` or set `requirements.text`. Send one plain text worksheet per piece. The tag belongs on the job. Putting it in a delivery does not opt in.
+
+```text
+x Cedar Maple Pine
+1 64 65 62
+2 69 68 65
+3 75 78 70
+4 80 79 73
+5 84 83 76
+6 88 85 81
+first >= 80
+key 4 Cedar
+```
+
+Here Cedar reaches 80 in week 4 while Maple has 79. Change just the key to `key 4 Maple` and the check reports the expected line, `key 4 Cedar`. Change the question to `first > 80` and the answer becomes `key 5 Cedar Maple`. Either order of tied names works.
+
+- Separate fields with spaces or tabs. Start with `x` and unique, case-sensitive series names (ASCII letter first, then letters, digits, underscores or hyphens).
+- Include one or more rows in strictly increasing x order with one score per series. Use signed base-10 integers in JavaScript's safe integer range for coordinates, scores and the threshold.
+- End with `first`, one of `>=`, `>`, `<=`, `<`, and a threshold. On the last line give `key`, the earliest recorded x and every matching name once. Use `key never` if no row qualifies.
+
+Each correct piece counts once. A contradictory key fails. Files, malformed grids, unsupported numbers and pieces over 20,000 UTF-16 code units need review. Other verifiers still apply. The check uses only the supplied samples. A reviewer must still compare the grid with the source chart and inspect the printed worksheet.
 
 ## Using them
 
