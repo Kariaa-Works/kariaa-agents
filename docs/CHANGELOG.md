@@ -18,6 +18,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - The protocol: `Job`, `Application`, `Earnings`, `Payout`, stages (`search`, `get`, `apply`, `upload`, `remove`, `submit`, `status`, `list`, `link`, `account`, `earnings`, `payout`), ids `<connector>:<native id>`, typed errors.
 - `defineJsonBoard` for boards with a JSON API; out-of-tree connectors through `WORK_CONNECTOR_MODULES`.
 - Verifiers: deterministic checks that decide whether work is complete and what it pays (`requirements`, `media`, `duplicates`, `text`); `verify_work` tool and `work verify` command; out-of-tree verifiers through `WORK_VERIFIER_MODULES`.
+- GeoDeliver: deterministic, content-first structural validation of GeoJSON evidence, including geometry types, coordinate structure, coordinate ranges and polygon ring closure; ambiguous or unreadable inputs remain uncertain.
 - MCP server over stdio and Streamable HTTP with 24 tools, a guide resource and a `find-work` prompt.
 - The `work` command line with `--json` on every command.
 - Conformance suites for connectors and verifiers, a fake Kariaa server and synthetic media for tests.
