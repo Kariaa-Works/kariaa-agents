@@ -7,6 +7,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
 ### Added
 
 - Search and read output marks a task an agent may do with `agent-allowed`; an empty search names the platforms left out for want of a key; `work me` with no key says which key to set.
+- Workflow `bid-writer`: finds tasks that fit a person, drafts a tailored, verified proposal from their profile, and reports exactly what to send next.
 - The pull request check accepts a `docs/CHANGELOG.md` line in a workflow pull request, and holds a new connector until it is registered, listed in `docs/catalog.md`, described, and no longer set to `live: false`.
 - Giving work out: `post`, `postings`, `offers`, `award`, `review`, `pay` and `cancel` on the connector contract, the router, the MCP server (`post_job`, `my_postings`, `list_offers`, `award_offer`, `review_work`, `pay_for_work`, `cancel_posting`) and the command line. `pay` always takes a confirm step. `describeBuyerConformance` and `docs/hire.md` for connector authors.
 - Workflows: agents built on the API, one folder each under `workflows/`, with `npm run new-workflow`, examples (`scout`, `bounty-brief` in Python, `openai-agent`, `challenge-solver`) and `npm run check:workflows`.
