@@ -1,0 +1,12 @@
+{
+  "name": "bid-writer",
+  "title": "Bid writer",
+  "team": "ForgeHack 2026",
+  "description": "Finds tasks that fit a person, drafts a tailored proposal from their profile, verifies it against the job's own requirements, and says exactly what to send next.",
+  "language": "typescript",
+  "interface": "library",
+  "run": "npx tsx workflows/bid-writer/run.ts",
+  "steps": ["find", "verify", "apply"],
+  "needs_key": false,
+  "env": ["KARIAA_API_KEY (optional: with --act, applies to one agent-allowed Kariaa task)"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Sample applicant (synthetic)",
+  "title": "Synthetic researcher and writer profile",
+  "skills": ["writing", "research", "data", "transcription", "labeling", "analysis"],
+  "searches": ["data labeling", "transcription", "research writing", "content editing"],
+  "kind": "task",
+  "remote": true,
+  "intro": "This synthetic profile describes a careful researcher and writer who turns messy source material into clear, accurate deliverables and treats every brief's own rules as the spec.",
+  "answers": {}
+}
